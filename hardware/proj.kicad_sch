@@ -1,0 +1,364 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "fe5b0b3a-f728-43ce-bb93-7926f4fd9939")
+	(paper "A4")
+	(title_block
+		(title "Projekat8 - Digitalni VATMETAR")
+		(company "Stefan Petrović, Dušan Ćetojević")
+		(comment 6 "Stefan Petrović")
+		(comment 7 "Dušan Ćetojević")
+	)
+	(lib_symbols)
+	(sheet
+		(at 72.39 114.3)
+		(size 41.91 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "0923be8c-1d1c-476a-bde1-fadfcafa6d4b")
+		(property "Sheetname" "Strujni_senzor"
+			(at 72.39 113.5884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "currentv2.kicad_sch"
+			(at 72.39 139.0146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 83.82)
+		(size 40.64 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "6399877b-e319-461b-b918-30fea7b2a359")
+		(property "Sheetname" "MCU"
+			(at 21.59 83.1084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "MCU.kicad_sch"
+			(at 21.59 105.9946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 116.84)
+		(size 40.64 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "712b97cb-6d4f-4f8f-8493-e8ff9246a597")
+		(property "Sheetname" "Analogni_mnozac"
+			(at 21.59 116.1284 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "anamul.kicad_sch"
+			(at 21.59 139.0146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 21.59)
+		(size 39.37 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "90a52d50-93ca-42ab-80dc-d56c736b3095")
+		(property "Sheetname" "LCD_Display"
+			(at 72.39 20.8784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "display.kicad_sch"
+			(at 72.39 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 52.07)
+		(size 40.64 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "993ec82f-4603-4127-9760-44f714784d3b")
+		(property "Sheetname" "MAX1498"
+			(at 21.59 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "max1498v2_sch.kicad_sch"
+			(at 21.59 75.5146 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 21.59 22.86)
+		(size 40.64 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "9c7aea44-408a-4c9d-9277-7fa31104108c")
+		(property "Sheetname" "PSu"
+			(at 21.59 22.1484 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power_supply.kicad_sch"
+			(at 21.59 45.0346 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "1")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 85.09)
+		(size 41.91 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "b79837c3-1a93-472f-a261-eb0e1793d533")
+		(property "Sheetname" "Naponski_senzor"
+			(at 72.39 84.3784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "untitled.kicad_sch"
+			(at 72.39 105.9946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Field2" ""
+			(at 72.39 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 72.39 52.07)
+		(size 41.91 24.13)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "e6ff2a8e-aa13-4c11-8f29-7669f669e14b")
+		(property "Sheetname" "Zujalica"
+			(at 72.39 51.3584 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "buzzer.kicad_sch"
+			(at 72.39 76.7846 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
