@@ -314,6 +314,48 @@
 		)
 	)
 	(sheet
+		(at 128.27 21.59)
+		(size 41.91 21.59)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "d551364e-884c-43e2-9997-314def0272d0")
+		(property "Sheetname" "Mounting holes"
+			(at 128.27 20.8784 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mounting.kicad_sch"
+			(at 128.27 43.7646 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "proj"
+				(path "/fe5b0b3a-f728-43ce-bb93-7926f4fd9939"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 72.39 52.07)
 		(size 41.91 24.13)
 		(exclude_from_sim no)

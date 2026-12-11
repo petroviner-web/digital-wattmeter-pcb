@@ -1,0 +1,10 @@
+(version 1)
+
+# IZOLACIJA 230 V: mrezna (izolovana) strana <-> niskonaponska (NN) strana
+# IEC 60664-1, ojacana izolacija, 300 V, stepen zagadjenja 2 -> min 6 mm.
+# Izuzeti su sami izolacioni elementi (U1, U14 = ACPL-790B, U7 = MEE3S) - njihov razmak daje kuciste.
+# Kod U7 (SIP modul, pinovi na 2.54 mm) izuzet je i bakar unutar njegovog courtyard-a.
+(rule "Izolacija_230V"
+   (layer outer)
+   (condition "(A.NetName == '+5V' || A.NetName == 'GND1' || A.NetName == 'Net-(C12-Pad1)' || A.NetName == 'Net-(C12-Pad2)' || A.NetName == 'Net-(C2-Pad1)' || A.NetName == 'Net-(F1-Pad2)' || A.NetName == 'Net-(J1-Pin_1)' || A.NetName == 'Net-(J1-Pin_2)' || A.NetName == 'Net-(J2-Pin_1)' || A.NetName == 'Net-(J3-Pin_1)' || A.NetName == 'Net-(J3-Pin_2)' || A.NetName == 'Net-(R12-Pad2)' || A.NetName == 'Net-(R3-Pad2)' || A.NetName == 'Net-(R4-Pad2)' || A.NetName == 'Net-(R5-Pad2)') && B.NetName != '' && (B.NetName != '+5V' && B.NetName != 'GND1' && B.NetName != 'Net-(C12-Pad1)' && B.NetName != 'Net-(C12-Pad2)' && B.NetName != 'Net-(C2-Pad1)' && B.NetName != 'Net-(F1-Pad2)' && B.NetName != 'Net-(J1-Pin_1)' && B.NetName != 'Net-(J1-Pin_2)' && B.NetName != 'Net-(J2-Pin_1)' && B.NetName != 'Net-(J3-Pin_1)' && B.NetName != 'Net-(J3-Pin_2)' && B.NetName != 'Net-(R12-Pad2)' && B.NetName != 'Net-(R3-Pad2)' && B.NetName != 'Net-(R4-Pad2)' && B.NetName != 'Net-(R5-Pad2)') && !A.memberOfFootprint('U1') && !B.memberOfFootprint('U1') && !A.memberOfFootprint('U14') && !B.memberOfFootprint('U14') && !A.memberOfFootprint('U7') && !B.memberOfFootprint('U7') && !A.intersectsCourtyard('U7') && !B.intersectsCourtyard('U7')")
+   (constraint clearance (min 6mm)))

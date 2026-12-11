@@ -2103,7 +2103,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Display:WC1602A"
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical"
 			(at 129.54 127 0)
 			(effects
 				(font

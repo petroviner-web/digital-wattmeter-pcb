@@ -20,21 +20,27 @@ Authors: **Stefan Petrović** and **Dušan Ćetojević**.
 | Analog multiplier (`Analogni_mnozac`) | MPY634 | Multiplies voltage and current signals into an instantaneous-power signal |
 | ADC (`MAX1498`) | MAX1498 | High-resolution A/D conversion of the measured signal |
 | Microcontroller (`MCU`) | ATmega328P, 16 MHz crystal, MCP23008 I/O expander | Reads the measurement, drives the display and the buzzer |
-| Display (`LCD_Display`) | WC1602A 16×2 LCD | Shows the result |
-| Buzzer (`Zujalica`) | TMB12A05, LM311 comparator, BC327 | Audible signal |
-| Power supply (`PSu`) | 18650 holder, LT1171 switching regulator, isolated DC/DC converters (Murata MEE3S0505SC, XP Power IA0515D), P-MOSFET switch | Supplies the low-voltage side and the isolated sides of the sensors |
+| Display (`LCD_Display`) | WC1602A 16×2 LCD module on a 1×16 header, 4 × M2.5 mounting holes | Shows the result |
+| Buzzer (`Zujalica`) | TMB12A05, LM311 comparator with hysteresis, BC327 | Audible alarm above a set power level |
+| Power supply (`PSu`) | 18650 holder (MPD BH-18650-PC), LT1171 switching regulator, isolated DC/DC converters (Murata MEE3S0505SC, XP Power IA0515D), P-MOSFET switch | Supplies the low-voltage side and the isolated sides of the sensors |
+| Mounting holes (`Mounting holes`) | 4 × M2.5 | Hold the LCD module on standoffs above the board |
 
 The full parts list is in [`docs/bom.csv`](docs/bom.csv) and the complete schematic in [`docs/schematic.pdf`](docs/schematic.pdf).
 
 ## PCB layout
 
-- Two copper layers, through-hole parts only, board about 202 × 143 mm
-- The 230 V side is a separate zone with its own warning label and a clear isolation gap to the low-voltage side; only the isolation amplifiers and isolated DC/DC converters cross it
-- Net classes for signal, power, two separate grounds and the mains (`Mreza_230V`) with wider clearances
-- Parts placed with space between them, for hand soldering and probing
-- Routed with Freerouting; two layout variants were compared (fully routed vs a smaller board) and this one was kept because it routes completely with fewer vias
+- Two copper layers, through-hole parts only, board 203 × 146 mm with a 3 mm margin from the parts to the edge on every side
+- Parts grouped into functional blocks, each labelled on the silkscreen: power supply, U/I measurement (230 V), analog processing, A/D converter, MCU, display and alarm
+- The LCD module sits on 11 mm standoffs; its outline is marked on the silkscreen and only its header is underneath it
+- **Isolation barrier:** keep-out zones about 8 mm wide between the 230 V side and the low-voltage side (no tracks, vias or copper pour), with 1 mm milled slots between the pin rows of both ACPL-790B isolation amplifiers. Only the isolation amplifiers and the isolated DC/DC converter cross it
+- **Isolation design rule** (`hardware/proj.kicad_dru`): at least 6 mm between any copper on the 230 V side and any copper on the low-voltage side (reinforced insulation, 300 V, pollution degree 2, IEC 60664-1). The isolation parts themselves are excluded, because their package sets that spacing
+- Net classes: signal, power, two separate grounds with different via sizes (`GND`, `GND1`), mains (`Mreza_230V`, 3 mm tracks, 2 mm clearance) and the mains voltage divider (`Mreza_delitelj`)
+- Ground pour on both layers: `GND` on the low-voltage side and `GND1` on the isolated side, joined across the layers by stitching vias on an 8 mm grid
+- Routed with Freerouting; the few connections it left open were finished with a small scripted router
 
-**Design rule check** (KiCad 9 `kicad-cli pcb drc`): 0 unconnected pads, 0 schematic/PCB mismatches, 11 open items to fix before ordering (annular ring below 0.2 mm on 8 pads, 3 clearance violations of 0.22 mm on low-voltage nets).
+**Design rule check** (KiCad 9 `kicad-cli pcb drc`, including the isolation rule): 0 errors, 0 warnings, 0 unconnected pads, 0 schematic/PCB mismatches.
+
+The weakest point of the isolation is the Murata MEE3S0505SC: its input and output pins are on a 2.54 mm pitch. A DC/DC converter rated for reinforced insulation would be needed in a real product.
 
 | Top | Bottom |
 |---|---|
@@ -43,7 +49,7 @@ The full parts list is in [`docs/bom.csv`](docs/bom.csv) and the complete schema
 ## Repository layout
 
 ```
-hardware/        KiCad 9 project: proj.kicad_pro, schematic sheets, proj.kicad_pcb, local symbol libraries
+hardware/        KiCad 9 project: proj.kicad_pro, schematic sheets, proj.kicad_pcb, proj.kicad_dru (isolation rule), local symbol libraries
 docs/            schematic.pdf, bom.csv, PCB renders
 fabrication/     gerbers_drill.zip (copper, mask, silkscreen, outline, drill)
 ```
