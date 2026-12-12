@@ -29,14 +29,14 @@ The full parts list is in [`docs/bom.csv`](docs/bom.csv) and the complete schema
 
 ## PCB layout
 
-- Two copper layers, through-hole parts only, board 203 × 146 mm with a 3 mm margin from the parts to the edge on every side
-- Parts grouped into functional blocks, each labelled on the silkscreen: power supply, U/I measurement (230 V), analog processing, A/D converter, MCU, display and alarm
-- The LCD module sits on 11 mm standoffs; its outline is marked on the silkscreen and only its header is underneath it
-- **Isolation barrier:** keep-out zones about 8 mm wide between the 230 V side and the low-voltage side (no tracks, vias or copper pour), with 1 mm milled slots between the pin rows of both ACPL-790B isolation amplifiers. Only the isolation amplifiers and the isolated DC/DC converter cross it
-- **Isolation design rule** (`hardware/proj.kicad_dru`): at least 6 mm between any copper on the 230 V side and any copper on the low-voltage side (reinforced insulation, 300 V, pollution degree 2, IEC 60664-1). The isolation parts themselves are excluded, because their package sets that spacing
-- Net classes: signal, power, two separate grounds with different via sizes (`GND`, `GND1`), mains (`Mreza_230V`, 3 mm tracks, 2 mm clearance) and the mains voltage divider (`Mreza_delitelj`)
+- Two copper layers, through-hole parts only, board 200.8 × 145.1 mm with a 3 mm margin from the parts to the edge on every side
+- Parts grouped into functional blocks, each labelled on the silkscreen: power supply, U/I measurement (230 V), analog processing, A/D converter, MCU, I/O expander, display and alarm; the 230 V area is also marked "OPASNO 230V" (danger, 230 V)
+- The LCD module stands vertically on the right side on 11 mm standoffs; its outline is marked on the silkscreen and only its header is underneath it
+- **Isolation barrier:** keep-out zones 5.4–5.9 mm wide between the 230 V side and the low-voltage side (no tracks, vias or copper pour), with 1 mm milled slots between the pin rows of both ACPL-790B isolation amplifiers. Only the isolation amplifiers and the isolated DC/DC converter cross it
+- **Isolation design rule** (`hardware/proj.kicad_dru`): at least 6 mm between any copper on the 230 V side and any copper on the low-voltage side (reinforced insulation, 300 V, pollution degree 2, IEC 60664-1). The ground pours are pulled back from the barrier to keep this distance. The isolation parts themselves are excluded, because their package sets that spacing
+- Net classes: signal, power, two separate grounds with different via sizes (`GND`, `GND1`), mains (`Mreza_230V`, 3 mm tracks, 2 mm clearance, 1.8 mm vias) and the mains voltage divider (`Mreza_delitelj`)
 - Ground pour on both layers: `GND` on the low-voltage side and `GND1` on the isolated side, joined across the layers by stitching vias on an 8 mm grid
-- Routed with Freerouting; the few connections it left open were finished with a small scripted router
+- Fully routed with Freerouting: 834 track segments, 11 signal vias, about 4.9 m of tracks
 
 **Design rule check** (KiCad 9 `kicad-cli pcb drc`, including the isolation rule): 0 errors, 0 warnings, 0 unconnected pads, 0 schematic/PCB mismatches.
 

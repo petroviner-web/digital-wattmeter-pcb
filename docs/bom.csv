@@ -8,7 +8,7 @@
 "C26","10u 25V","Capacitor_THT:CP_Radial_D6.3mm_P2.50mm","1"
 "C29,C31,C35,C38","10u 16V","Capacitor_THT:CP_Radial_D6.3mm_P2.50mm","4"
 "C40,C41","22p","Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm","2"
-"C46","4u7","Capacitor_THT:CP_Radial_D6.3mm_P2.50mm","1"
+"C46","4u7","Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm","1"
 "C51","1u","Capacitor_THT:C_Disc_D6.0mm_W2.5mm_P5.00mm","1"
 "D1,D3,D5,D12","1N4148","Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal","4"
 "D2,D4,D6,D8","1N4742A","Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal","4"

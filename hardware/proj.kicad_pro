@@ -48,7 +48,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "min_clearance": 0.5
+          "min_clearance": 0.0
         }
       },
       "diff_pair_dimensions": [],
@@ -237,6 +237,14 @@
         {
           "diameter": 1.778,
           "drill": 0.889
+        },
+        {
+          "diameter": 1.0,
+          "drill": 0.5
+        },
+        {
+          "diameter": 1.8,
+          "drill": 1.0
         }
       ],
       "zones_allow_external_fillets": false
@@ -537,8 +545,8 @@
         "priority": 2,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 0.762,
-        "via_diameter": 1.27,
-        "via_drill": 0.635,
+        "via_diameter": 1.0,
+        "via_drill": 0.5,
         "wire_width": 6
       },
       {
@@ -555,8 +563,8 @@
         "priority": 0,
         "schematic_color": "rgba(0, 0, 0, 0.000)",
         "track_width": 3.0,
-        "via_diameter": 2.5,
-        "via_drill": 1.2,
+        "via_diameter": 1.8,
+        "via_drill": 1.0,
         "wire_width": 6
       },
       {
@@ -849,7 +857,7 @@
       "Zujalica"
     ],
     [
-      "d551364e-884c-43e2-9997-314def0272d0",
+      "91c5e834-6da1-4852-afa2-e3a21207235d",
       "Mounting holes"
     ]
   ],
